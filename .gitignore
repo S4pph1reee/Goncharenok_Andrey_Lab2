@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Данные не отслеживаются гитом (требование ТЗ)
+data/
+
+# Окружение
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ОС и IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
